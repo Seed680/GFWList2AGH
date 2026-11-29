@@ -10017,7 +10017,6 @@ payload:
   - DOMAIN-SUFFIX,adiexpress.com
   - DOMAIN-SUFFIX,adigifactory.com
   - DOMAIN-SUFFIX,adiic.com
-  - DOMAIN-SUFFIX,adimages.sina.com.hk
   - DOMAIN-SUFFIX,adinall.com
   - DOMAIN-SUFFIX,adipman.net
   - DOMAIN-SUFFIX,adjdds.com
@@ -46973,6 +46972,7 @@ payload:
   - DOMAIN-SUFFIX,herenit.com
   - DOMAIN-SUFFIX,herllamo-med.com
   - DOMAIN-SUFFIX,herllamo.com
+  - DOMAIN-SUFFIX,hermes.hupu.com
   - DOMAIN-SUFFIX,hero-geek.com
   - DOMAIN-SUFFIX,hero.com
   - DOMAIN-SUFFIX,herocoming.com
