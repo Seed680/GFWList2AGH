@@ -13613,6 +13613,7 @@ payload:
   - DOMAIN-SUFFIX,arv.us
   - DOMAIN-SUFFIX,arvato-ocs.com
   - DOMAIN-SUFFIX,arvinhk.com
+  - DOMAIN-SUFFIX,arwf.org
   - DOMAIN-SUFFIX,aryasec.com
   - DOMAIN-SUFFIX,aryenmotors.com
   - DOMAIN-SUFFIX,as-doll.com
@@ -25068,7 +25069,6 @@ payload:
   - DOMAIN-SUFFIX,cloudyuxi.com
   - DOMAIN-SUFFIX,cloudzhongshan.com
   - DOMAIN-SUFFIX,cloudzhuhai.com
-  - DOMAIN-SUFFIX,clourls.com
   - DOMAIN-SUFFIX,clpcdn.com
   - DOMAIN-SUFFIX,clpga.org
   - DOMAIN-SUFFIX,clpr.tn
@@ -38014,7 +38014,6 @@ payload:
   - DOMAIN-SUFFIX,fly160.com
   - DOMAIN-SUFFIX,fly1999.com
   - DOMAIN-SUFFIX,fly3949.com
-  - DOMAIN-SUFFIX,fly4win.com
   - DOMAIN-SUFFIX,fly63.com
   - DOMAIN-SUFFIX,fly84.com
   - DOMAIN-SUFFIX,fly998.com
@@ -41661,6 +41660,7 @@ payload:
   - DOMAIN-SUFFIX,gitv.tv
   - DOMAIN-SUFFIX,gityuan.com
   - DOMAIN-SUFFIX,gityx.com
+  - DOMAIN-SUFFIX,giv.red
   - DOMAIN-SUFFIX,givecharleston.org
   - DOMAIN-SUFFIX,giveda.com
   - DOMAIN-SUFFIX,giyu8.com
@@ -42700,7 +42700,6 @@ payload:
   - DOMAIN-SUFFIX,goujianwu.com
   - DOMAIN-SUFFIX,goukk.com
   - DOMAIN-SUFFIX,goukuai.com
-  - DOMAIN-SUFFIX,goulegu.com
   - DOMAIN-SUFFIX,goulew.com
   - DOMAIN-SUFFIX,goulong.com
   - DOMAIN-SUFFIX,goumee.com
@@ -62544,7 +62543,6 @@ payload:
   - DOMAIN-SUFFIX,kfrc.co
   - DOMAIN-SUFFIX,kfsddj.com
   - DOMAIN-SUFFIX,kfskxy.com
-  - DOMAIN-SUFFIX,kfurl.cn
   - DOMAIN-SUFFIX,kfw001.com
   - DOMAIN-SUFFIX,kfzdh.com
   - DOMAIN-SUFFIX,kfzimg.com
@@ -70304,6 +70302,7 @@ payload:
   - DOMAIN-SUFFIX,me-game.com
   - DOMAIN-SUFFIX,me-l.co
   - DOMAIN-SUFFIX,me-qr.com
+  - DOMAIN-SUFFIX,me-short-link.com
   - DOMAIN-SUFFIX,me-tencent.com
   - DOMAIN-SUFFIX,me-url.com
   - DOMAIN-SUFFIX,me.news
@@ -71983,7 +71982,6 @@ payload:
   - DOMAIN-SUFFIX,mkto-ab570052.com
   - DOMAIN-SUFFIX,mkto-ab570128.com
   - DOMAIN-SUFFIX,mkto-ab580004.com
-  - DOMAIN-SUFFIX,mkto-abm0229.com
   - DOMAIN-SUFFIX,mkto-cs0007.com
   - DOMAIN-SUFFIX,mkto-d0071.com
   - DOMAIN-SUFFIX,mkto-lon020062.com
@@ -72011,10 +72009,8 @@ payload:
   - DOMAIN-SUFFIX,mkto-sj010128.com
   - DOMAIN-SUFFIX,mkto-sj010203.com
   - DOMAIN-SUFFIX,mkto-sj020254.com
-  - DOMAIN-SUFFIX,mkto-sj050202.com
   - DOMAIN-SUFFIX,mkto-sj070214.com
   - DOMAIN-SUFFIX,mkto-sj080251.com
-  - DOMAIN-SUFFIX,mkto-sj090132.com
   - DOMAIN-SUFFIX,mkto-sj130243.com
   - DOMAIN-SUFFIX,mkto-sj170174.com
   - DOMAIN-SUFFIX,mkto-sj180011.com
@@ -72026,6 +72022,7 @@ payload:
   - DOMAIN-SUFFIX,mkto-sj290040.com
   - DOMAIN-SUFFIX,mkto-sj310061.com
   - DOMAIN-SUFFIX,mkto-sj320080.com
+  - DOMAIN-SUFFIX,mkto-sjh0084.com
   - DOMAIN-SUFFIX,mkto-sji0183.com
   - DOMAIN-SUFFIX,mkto-sjo0288.com
   - DOMAIN-SUFFIX,mkto-sn020063.com
@@ -76549,11 +76546,9 @@ payload:
   - DOMAIN-SUFFIX,nt56.net
   - DOMAIN-SUFFIX,nt6y.com
   - DOMAIN-SUFFIX,nt7fck19y3.com
-  - DOMAIN-SUFFIX,ntalij.com
   - DOMAIN-SUFFIX,ntalker.com
   - DOMAIN-SUFFIX,ntaow.com
   - DOMAIN-SUFFIX,ntap.com
-  - DOMAIN-SUFFIX,ntbk.tr
   - DOMAIN-SUFFIX,ntbx.ir
   - DOMAIN-SUFFIX,ntc-lft.com
   - DOMAIN-SUFFIX,ntc.sh
@@ -98434,6 +98429,7 @@ payload:
   - DOMAIN-SUFFIX,tinyvid.io
   - DOMAIN-SUFFIX,tinyvnn.com
   - DOMAIN-SUFFIX,tinywan.com
+  - DOMAIN-SUFFIX,tinyy.me
   - DOMAIN-SUFFIX,tinyy.xyz
   - DOMAIN-SUFFIX,tinyyuan.com
   - DOMAIN-SUFFIX,tipaipai.com
